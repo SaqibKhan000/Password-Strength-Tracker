@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+
+
+   <div class="input">
+    <input type="password" placeholder="Password">
+    <p>Password is <span id="strength"></span></p>
+   </div>
+
+<script>
+    let para = document.querySelector("p");
+    let strength = document.querySelector("#strength");
+    let input = document.querySelector("input");
+    input.addEventListener("input", () => {
+    if(input.value.length === 0){
+        para.style.display = "none";
+    }
+      else if(input.value.length < 4){
+        para.style.display = "block";
+        strength.textContent = "weak";
+        para.style.color = "red";
+       }else if(input.value.length >= 4 && input.value.length < 6) {
+         para.style.display = "block";
+        para.style.color = "yellow";
+        strength.textContent = "medium";
+       }else if(input.value.length >= 6) {
+         para.style.display = "block";
+        para.style.color = "yellowgreen";
+        strength.textContent = "strong";
+       } 
+       else{
+        para.style.display = "none";
+       }
+   });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    height: 100vh;
+    width: 100%;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background-color: #121212;
+}
+.input input{
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 3px;
+    background-color: transparent;
+    border: 1px solid gainsboro;
+    color: white;
+}
+.input p{
+    font-size: 18px;
+    color: white;
+    margin-top: 10px;
+    display: none;
+}
